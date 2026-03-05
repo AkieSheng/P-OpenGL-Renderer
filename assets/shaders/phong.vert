@@ -16,7 +16,7 @@ void main()
     vec4 worldPos = uModel * vec4(aPos, 1.0);
     vWorldPos = worldPos.xyz;
 
-    // 先用 mat3(uModel) 转法线（后面再升级到 normalMatrix）
+    // 用 mat3(uModel) 转法线，后面考虑升级到 normalMatrix
     vNormal = mat3(uModel) * aNormal;
     vUV = aUV;
 

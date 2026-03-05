@@ -58,14 +58,15 @@ void main()
 
     vec3 albedo = (uUseTexture == 1) ? texture(uDiffuseTex, vUV).rgb : vec3(0.80);
 
-    vec3 ambient = 0.08 * albedo;
+    vec3 ambient = 0.18 * albedo;
 
     float diff = max(dot(N, L), 0.0);
+    diff = max(diff, 0.10); // 背面环境散射
     vec3 diffuse = diff * albedo * uLightColor;
 
     float specPow = 32.0;
     float spec = pow(max(dot(V, R), 0.0), specPow);
-    vec3 specular = spec * uLightColor * 0.35;
+    vec3 specular = spec * uLightColor * 0.5;
 
     float shadow = ShadowFactor(vLightSpacePos); // 0..1
     vec3 color = ambient + (1.0 - shadow) * (diffuse + specular);
