@@ -198,7 +198,6 @@
   <ItemGroup>
     <None Include=".gitignore" />
     <None Include=".gitmodules" />
-    <None Include="assets\shaders\common.glsl" />
     <None Include="assets\shaders\instancing.frag" />
     <None Include="assets\shaders\instancing.vert" />
     <None Include="assets\shaders\phong.frag" />

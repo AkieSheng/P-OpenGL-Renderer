@@ -93,7 +93,6 @@
   <ItemGroup>
     <None Include="README.md" />
     <None Include=".gitignore" />
-    <None Include="assets\shaders\common.glsl" />
     <None Include="assets\shaders\instancing.frag" />
     <None Include="assets\shaders\instancing.vert" />
     <None Include="assets\shaders\phong.frag" />
