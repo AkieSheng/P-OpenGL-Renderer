@@ -1,6 +1,3 @@
-############################
-# Visual Studio
-############################
 
 .vs/
 *.VC.db
@@ -9,10 +6,6 @@
 *.user
 *.userosscache
 *.sln.docstates
-
-############################
-# Build files
-############################
 
 x64/
 Debug/
@@ -27,37 +20,17 @@ out/
 *.log
 *.tlog
 
-############################
-# CMake build (for glfw)
-############################
-
 vendor/glfw/build/
-
-############################
-# Temporary files
-############################
 
 *.tmp
 *.cache
 *.bak
 
-############################
-# OS
-############################
-
 .DS_Store
 Thumbs.db
 
-############################
-# Optional large assets
-############################
-
 assets/models/
 assets/textures/highres/
-
-############################
-# Python cache (if used)
-############################
 
 __pycache__/
 *.pyc
